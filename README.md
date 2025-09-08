@@ -35,5 +35,11 @@
 
 Восстановите дамп в базу данных sakila:
 <img width="663" height="1169" alt="image" src="https://github.com/user-attachments/assets/b4e5f1df-d1fe-4ff3-abcc-ac5fc64bfda8" />
+<img width="1291" height="785" alt="image" src="https://github.com/user-attachments/assets/ab87d7f0-3012-4138-ab9e-f891d30821ff" />
+<img width="1291" height="1249" alt="image" src="https://github.com/user-attachments/assets/f3b981a2-55a4-447a-a14a-a54a0912e9e2" />
 
 ---
+
+### Задание 2.
+
+<img width="664" height="965" alt="image" src="https://github.com/user-attachments/assets/b017bdee-4070-4ba9-9438-7ca8062d8f45" />
